@@ -1,0 +1,13 @@
+# Secrets
+agent/auth.json
+
+# Generated / bulky data
+agent/sessions/
+agent/bin/
+agent/install/
+agent/web-search-cache/
+agent/missions/
+agent/models-store.json
+
+# Local package lock artifacts
+agent/npm/package-lock.json

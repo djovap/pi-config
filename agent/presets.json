@@ -1,0 +1,10 @@
+{
+  "local": {
+    "provider": "lmstudio",
+    "model": "unsloth/qwen4-35b-a3b"
+  },
+  "cloud": {
+    "provider": "openrouter",
+    "model": "deepseek/deepseek-v4.1-flash-1017"
+  }
+}

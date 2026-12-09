@@ -1,0 +1,6 @@
+{
+  "openrouter": {
+    "type": "api_key",
+    "key": "<your-openrouter-api-key>"
+  }
+}

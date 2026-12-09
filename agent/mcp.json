@@ -1,0 +1,65 @@
+{
+  "$schema": "https://pi.dev/schemas/mcp.schema.json",
+  "mcpServers": {
+    "playwright": {
+      "command": "npx",
+      "args": ["-y", "@playwright/mcp@latest"],
+      "description": "Drive a real browser with Playwright: navigate, click, type, screenshot, inspect pages.",
+      "exposure": "codemode",
+      "timeout": 120
+    },
+    "sonarqube": {
+      "command": "docker",
+      "args": [
+        "run",
+        "--init",
+        "--pull=always",
+        "-i",
+        "--rm",
+        "-e",
+        "SONARQUBE_TOKEN",
+        "-e",
+        "SONARQUBE_URL",
+        "sonarsource/sonarqube-mcp"
+      ],
+      "env": {
+        "SONARQUBE_TOKEN": "squ_106e15402aa89e8fe7e20a6cd0bb6804edb4a2a7",
+        "SONARQUBE_URL": "https://sonar.djovap.com"
+      },
+      "description": "SonarQube code quality and analysis results.",
+      "exposure": "codemode",
+      "enabled": false
+    },
+    "blender-mcp": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "git+https://projects.blender.org/lab/blender_mcp.git#subdirectory=mcp",
+        "--with",
+        "mcp[cli]<2",
+        "blender-mcp",
+        "--transport",
+        "stdio"
+      ],
+      "env": {
+        "PYTHONUNBUFFERED": "1"
+      },
+      "description": "Control a running Blender instance over the BlenderMCP add-on.",
+      "exposure": "codemode",
+      "enabled": false
+    },
+    "freecad-mcp": {
+      "command": "uvx",
+      "args": ["freecad-mcp"],
+      "description": "Drive FreeCAD: create and inspect CAD models.",
+      "exposure": "codemode",
+      "enabled": false
+    },
+    "penpot": {
+      "url": "https://penpot.djovap.com/mcp/stream?userToken=eyJhbGciOiJBMjU2S1ciLCJlbmMiOiJBMjU2R0NNIn0.hvfJfrhRP36cpqJgorM9awDlRxGzLV9q8ILvKyIZ_sisLQpPCrPQgw.1zcyTVVoXiQ5ZtDl.KZ7IKuFKd39Xjqq_v96erlFANP1l6yWKLUXSR5crj2NdvrwKSBTCu5dyIQDVFMb-JroThvB9j4ts0ji272bWrDkJBaYi_4CT_k0qmETK7TSinEyMmkVYcazG4kqbRKkiW_8d1ZNDxjVbzpmnnyNBJI9r1apdWd3i47ljVQkWj4OcXazmOAsFGt_TrEySAllgbJNAswSGXMmWd2_fGtcRtuA.KU6LCbomHyNC8s4aDXfA9Q",
+      "description": "Penpot design files: read and edit projects and pages.",
+      "exposure": "codemode",
+      "enabled": false
+    }
+  }
+}
