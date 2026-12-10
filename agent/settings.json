@@ -1,15 +1,29 @@
 {
   "defaultProvider": "lmstudio",
   "defaultModel": "unsloth/qwen4-35b-a3b",
+  "modelThinkingLevels": {
+    "lmstudio/unsloth/qwen4-35b-a3b": "xhigh"
+  },
   "lastChangelogVersion": "1.8.0",
-  "defaultTools": ["+codemode", "+tool_search"],
-  "skills": ["~/.pi/agent/skills"],
-  "packages": ["npm:pi-md-render", "npm:pi-subagents", "npm:pi-web-access"],
+  "defaultTools": [
+    "+codemode",
+    "+tool_search"
+  ],
+  "skills": [
+    "~/.pi/agent/skills"
+  ],
+  "packages": [
+    "npm:pi-md-render",
+    "npm:pi-subagents",
+    "npm:pi-web-access",
+    "npm:pi-rtk-optimizer"
+  ],
   "extensionChangelogVersions": {
     "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.48.0",
     "{\"source\":\"npm:pi-claude-code-ui\",\"scope\":\"user\"}": "1.0.115",
     "{\"source\":\"npm:@tintinweb/pi-subagents\",\"scope\":\"user\"}": "0.26.3",
-    "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.90.0"
+    "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.90.0",
+    "{\"source\":\"npm:pi-rtk-optimizer\",\"scope\":\"user\"}": "0.9.0"
   },
   "theme": "modern-chat",
   "terminalThemePrevious": "modern-chat"

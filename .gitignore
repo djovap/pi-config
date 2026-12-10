@@ -11,3 +11,6 @@ agent/models-store.json
 
 # Local package lock artifacts
 agent/npm/package-lock.json
+
+# Dependencies
+node_modules/

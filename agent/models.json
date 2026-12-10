@@ -9,7 +9,7 @@
       "models": [
         {
           "id": "unsloth/qwen4-35b-a3b",
-          "name": "Qwen4 35B A3B · Splash",
+          "name": "Qwen4 35B A3B",
           "reasoning": true,
           "thinkingLevelMap": {
             "off": "none",

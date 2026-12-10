@@ -1,0 +1,7 @@
+{
+  "name": "better-render-deps",
+  "private": true,
+  "dependencies": {
+    "beautiful-mermaid": "^1.1.3"
+  }
+}

@@ -16,6 +16,17 @@ Adapt skill instructions to available Pi tools rather than assuming another harn
 
 Avoid unnecessary ceremony for trivial tasks.
 
+## Delegation
+
+- Decide whether to delegate before you read any code.
+- Broad searches, including web research across multiple sources (where something is handled, every caller of a function): launch a `scout`.
+- Do not run broad research inline in the main session; fan it out to `scout` subagents and keep only the decisions and the final answer here.
+- A change that touches more than three files: launch a `worker` with the goal; don't read those files first.
+- Independent parts: one subagent each, launched in parallel.
+- A quick lookup in one file or a one-line edit: do it yourself.
+- Don't redo a subagent's work to check it; read only the lines its report cites.
+- You keep the decisions and write the final answer.
+
 ## Superpowers storage conventions
 
 Use `.local/superpowers/` at the repository root for all Superpowers-generated artifacts, including specifications, designs, implementation plans, progress records, and temporary workflow data.
